@@ -1,0 +1,3 @@
+Q:\IPM_URO_RAN\DFT\dft_vasp_calc\pots-pbe
+Q:\IPM_URO_RAN\DFT\dft_vasp_calc\input\test_3
+Q:\IPM_URO_RAN\DFT\dft_vasp_calc\input\Fe3Al
